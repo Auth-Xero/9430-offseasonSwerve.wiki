@@ -2,6 +2,12 @@ For all processes and notes, please document findings here. With each top-level 
 
 # November 2024
 Notes for November 2024
-## Tidus
+## Titus
+
+## Isadora
+
+# December 2024
+Notes for December 2024
+## Titus 
 
 ## Isadora
