@@ -3,7 +3,8 @@ For all processes and notes, please document findings here. With each top-level 
 # November 2024
 Notes for November 2024
 ## Titus
-
+### 11/13/2024 
+- Created SmartDashboardUtils which will be where all of the handling of SmartDashboard will take place
 ## Isadora
 
 # December 2024
