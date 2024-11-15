@@ -5,6 +5,9 @@ Notes for November 2024
 ## Titus
 ### 11/13/2024 
 - Created SmartDashboardUtils which will be where all of the handling of SmartDashboard will take place
+### 11/14/2024 
+- Implemented more SmartDashboard values and started working with ShuffleBoard
+- Added some GUI buttons that can be used to trigger commands or change variables
 ## Isadora
 
 # December 2024
