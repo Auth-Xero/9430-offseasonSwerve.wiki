@@ -8,6 +8,9 @@ Notes for November 2024
 ### 11/14/2024 
 - Implemented more SmartDashboard values and started working with ShuffleBoard
 - Added some GUI buttons that can be used to trigger commands or change variables
+### 11/19/2024 
+- I found an improved version of ShuffleBoard called Elastic
+- Installed and implemented Elastic
 ## Isadora
 
 # December 2024
