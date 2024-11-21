@@ -11,6 +11,9 @@ Notes for November 2024
 ### 11/19/2024 
 - I found an improved version of ShuffleBoard called Elastic
 - Installed and implemented Elastic
+### 11/20/2024 
+- Added more to the Elastic Dashboard
+- Added more methods to PhotonVisionUtils
 ## Isadora
 
 # December 2024
