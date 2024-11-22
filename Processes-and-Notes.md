@@ -14,6 +14,9 @@ Notes for November 2024
 ### 11/20/2024 
 - Added more to the Elastic Dashboard
 - Added more methods to PhotonVisionUtils
+### 11/21/2024 
+- Tested swerve drive on the robot
+- Tried to fix swerve drive on the robot
 ## Isadora
 
 # December 2024
